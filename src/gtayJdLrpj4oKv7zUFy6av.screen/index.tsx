@@ -74,7 +74,7 @@ export default function Landing(props: Props) {
 export const args = {
   state: 'loading',
   meetingId: '845 9615 8568',
-  passcode: 'sWbNuGzflMrZTEtH47bOV7FbkwtXlc',
+  passcode: '202601',
 }
 
 export const argTypes = {
